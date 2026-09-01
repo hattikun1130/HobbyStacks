@@ -3,19 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <title>HobbyStacks</title>
 </head>
 <body>
   <header class="site-header">
-    <img href="#" src="img\HobbyStacksロゴ.png" alt="HobbyStacksロゴ" class="logo-img">
     <a href="#" class="logo">
+      <img src="img/HobbyStacksロゴ.png" alt="HobbyStacksロゴ" class="logo-img">
       <span class="logo-text">HobbyStacks</span>
     </a>
-      <nav class="nav-menu">
-        <a href="#about">About</a>
-        <a href="#travel">Travel</a>
-        <a href="#gallery">Gallery</a>
+
+    <nav class="nav-menu">
+      <a href="#about">About</a>
+      <a href="#travel">Travel</a>
+      <a href="#gallery">Gallery</a>
     </nav>
   </header>
 
@@ -23,17 +27,17 @@
     <section class="main-visual">
       <div class="main-visual-content">
         <p class="main-visual-label">YOUR JOURNEY, YOUR STORY</p>
-          <h1>
-            旅の思い出を、<br>
-            ひとつずつ積み重ねる。
-          </h1>
-          <p class="main-visual-description">
-            旅行と飛行機の記録をまとめた、<br>
-            私のデジタルアルバム。
-          </p>
-          <a href="#travel" class="main-visual-button">
-            旅行記を見る
-          </a>
+        <h1>
+          旅の思い出を、<br>
+          ひとつずつ積み重ねる。
+        </h1>
+        <p class="main-visual-description">
+          旅行と飛行機の記録をまとめた、<br>
+          私のデジタルアルバム。
+        </p>
+        <a href="#travel" class="main-visual-button">
+          旅行記を見る
+        </a>
       </div>
     </section>
 
@@ -42,8 +46,10 @@
         <p class="section-label">ABOUT</p>
         <h2>HobbyStacksについて</h2>
         <p class="about-description">
-          HobbyStacksは、これまで訪れた場所や出会った景色、<br>飛行機との思い出を記録するWebサイトです。
+          HobbyStacksは、これまで訪れた場所や出会った景色、<br>
+          飛行機との思い出を記録するWebサイトです。
         </p>
+
         <ul class="profile-list">
           <li>
             <span class="profile-title">訪れた場所</span>
@@ -66,28 +72,61 @@
         <p class="section-label">TRAVEL</p>
         <h2>旅行記</h2>
         <p class="travel-description">
-          これまでの旅行の思い出を、<br>写真とともに。
+          これまでの旅行の思い出を、<br>
+          写真とともに。
         </p>
+
         <div class="travel-list">
-          <div class="travel-item">
-            <img src="img\travel1.jpg" alt="旅行1の写真" class="travel-item-img">
-            <h3 class="travel-item-title">旅行1</h3>
-            <p class="travel-item-description">旅行1の説明文が入ります。</p>
-          </div>
-          <div class="travel-item">
-            <img src="img\travel2.jpg" alt="旅行2の写真" class="travel-item-img">
-            <h3 class="travel-item-title">旅行2</h3>
-            <p class="travel-item-description">旅行2の説明文が入ります。</p>
-          </div>
-          <div class="travel-item">
-            <img src="img\travel3.jpg" alt="旅行3の写真" class="travel-item-img">
-            <h3 class="travel-item-title">旅行3</h3>
-            <p class="travel-item-description">旅行3の説明文が入ります。</p>
-          </div>
+          <article class="travel-item">
+            <div class="travel-item-image">
+              <img src="img/travel1.jpg" alt="旅行1の写真">
+              <span class="travel-number">TRIP 01</span>
+            </div>
+            <div class="travel-item-body">
+              <div class="travel-meta">
+                <span>JOURNEY</span>
+                <span>MEMORY</span>
+              </div>
+              <h3>旅行1</h3>
+              <p>旅行1の説明文が入ります。</p>
+              <a href="#" class="travel-link">旅の記録を見る <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-item">
+            <div class="travel-item-image">
+              <img src="img/travel2.jpg" alt="旅行2の写真">
+              <span class="travel-number">TRIP 02</span>
+            </div>
+            <div class="travel-item-body">
+              <div class="travel-meta">
+                <span>JOURNEY</span>
+                <span>MEMORY</span>
+              </div>
+              <h3>旅行2</h3>
+              <p>旅行2の説明文が入ります。</p>
+              <a href="#" class="travel-link">旅の記録を見る <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-item">
+            <div class="travel-item-image">
+              <img src="img/travel3.jpg" alt="旅行3の写真">
+              <span class="travel-number">TRIP 03</span>
+            </div>
+            <div class="travel-item-body">
+              <div class="travel-meta">
+                <span>JOURNEY</span>
+                <span>MEMORY</span>
+              </div>
+              <h3>旅行3</h3>
+              <p>旅行3の説明文が入ります。</p>
+              <a href="#" class="travel-link">旅の記録を見る <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
         </div>
       </div>
-  </main>  
-
-  
+    </section>
+  </main>
 </body>
 </html>
