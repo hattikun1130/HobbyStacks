@@ -72,7 +72,6 @@ collections:
                     fields:
                       - { label: 本文, name: text, widget: text }
       - { label: 一覧順, name: listOrder, widget: number, value_type: int, required: false }
-      - { label: ページ生成可, name: pageReady, widget: hidden, default: true }
   - name: blogs
     label: BLOG
     folder: content/posts

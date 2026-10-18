@@ -121,7 +121,7 @@ ${renderBody(post.body)}
 }
 
 function renderArticleCard(post, tagsById, typesById) {
-  const ready = post.pageReady !== false && post.body.length > 0;
+  const ready = post.body.length > 0;
   const title = post.listTitle ?? post.title;
   const tagLabels = post.tags.map((tagId) => {
     const tag = tagsById.get(tagId);
@@ -246,7 +246,7 @@ for (const post of publishedPosts) {
   for (const tagId of post.tags) {
     if (!tagsById.has(tagId)) throw new Error(`記事「${post.id}」が未定義のタグを参照しています: ${tagId}`);
   }
-  if (post.body.length > 0 && post.pageReady !== false) {
+  if (post.body.length > 0) {
     const html = renderPost(post, tagsById, typesById);
     await writeFile(path.join(outputDirectory, `${post.slug}.html`), html, 'utf8');
   }
