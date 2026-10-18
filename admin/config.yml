@@ -160,5 +160,5 @@ collections:
     identifier_field: label
     slug: '{{id}}'
     fields:
-      - { label: タグID, name: id, widget: string, hint: 英小文字とハイフンで入力します。例: osaka }
+      - { label: タグID, name: id, widget: string, hint: '英小文字とハイフンで入力します。例: osaka' }
       - { label: 表示名, name: label, widget: string }
