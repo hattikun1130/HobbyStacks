@@ -10,6 +10,16 @@
           "text": "テスト投稿のBLOGです\nなにもありませんよ"
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "テスト２",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "まあそういうこともあるんだよね！"
+        }
+      ]
     }
   ],
   "coverImage": "/img/uploads/スクリーンショット-2026-04-29-183452.png",
