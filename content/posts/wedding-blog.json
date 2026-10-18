@@ -1,0 +1,16 @@
+{
+  "id": "blog-wedding-invitation",
+  "listOrder": 2,
+  "type": "blog",
+  "title": "結婚式にお呼ばれした話",
+  "slug": "wedding-invitation",
+  "status": "published",
+  "publishedAt": null,
+  "summary": "従兄の結婚式にお呼ばれしました。非常に楽しい式でございまして。",
+  "coverImage": "img/結婚式お呼ばれ1.jpg",
+  "coverAlt": "従兄の結婚式の写真",
+  "tags": ["wedding"],
+  "typeData": {},
+  "body": [],
+  "pageReady": false
+}

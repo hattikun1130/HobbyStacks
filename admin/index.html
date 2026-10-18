@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>記事管理｜HobbyStacks</title>
+  <link id="cms-config" href="config.yml" type="text/yaml" rel="cms-config-url">
+  <script>
+    if (new URLSearchParams(window.location.search).get('preview') === '1') {
+      document.getElementById('cms-config').href = 'config.preview.yml';
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</head>
+<body>
+  <noscript>記事管理画面を使うにはJavaScriptを有効にしてください。</noscript>
+</body>
+</html>

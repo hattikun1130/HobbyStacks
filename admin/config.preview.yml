@@ -1,0 +1,143 @@
+backend:
+  name: test-repo
+
+media_folder: img/uploads
+public_folder: /img/uploads
+locale: ja
+
+collections:
+  - name: trips
+    label: 旅行記（TRIP）
+    folder: content/posts
+    create: true
+    extension: json
+    format: json
+    identifier_field: title
+    slug: '{{slug}}'
+    filter:
+      field: type
+      value: trip
+    fields:
+      - { label: 記事ID, name: id, widget: string }
+      - { label: 種別, name: type, widget: hidden, default: trip }
+      - { label: 記事タイトル, name: title, widget: string }
+      - { label: URL用slug, name: slug, widget: string }
+      - { label: 公開状態, name: status, widget: select, options: [draft, published], default: draft }
+      - { label: 公開日, name: publishedAt, widget: date, required: false, format: 'YYYY-MM-DD' }
+      - { label: 概要, name: summary, widget: text }
+      - { label: 一覧画像, name: coverImage, widget: image, required: false }
+      - { label: 画像の説明, name: coverAlt, widget: string, required: false }
+      - label: タグ
+        name: tags
+        widget: relation
+        collection: tags
+        search_fields: [label]
+        value_field: id
+        display_fields: [label]
+        multiple: true
+        required: false
+      - label: 旅行情報
+        name: typeData
+        widget: object
+        fields:
+          - { label: 行き先, name: destination, widget: string }
+          - { label: 旅行番号, name: tripNumber, widget: number, value_type: int, required: false }
+          - { label: 開始日, name: startDate, widget: date, required: false, format: 'YYYY-MM-DD' }
+          - { label: 終了日, name: endDate, widget: date, required: false, format: 'YYYY-MM-DD' }
+      - label: 本文
+        name: body
+        widget: list
+        typeKey: type
+        types:
+          - label: 写真
+            name: image
+            widget: object
+            fields:
+              - { label: 写真, name: src, widget: image }
+              - { label: 代替テキスト, name: alt, widget: string }
+              - { label: 写真の説明, name: caption, widget: string, required: false }
+          - label: 見出しと文章
+            name: section
+            widget: object
+            fields:
+              - { label: 見出し, name: heading, widget: string }
+              - label: 段落
+                name: blocks
+                widget: list
+                typeKey: type
+                types:
+                  - label: 文章
+                    name: paragraph
+                    widget: object
+                    fields:
+                      - { label: 本文, name: text, widget: text }
+      - { label: 一覧順, name: listOrder, widget: number, value_type: int, required: false }
+      - { label: ページ生成可, name: pageReady, widget: hidden, default: true }
+  - name: blogs
+    label: BLOG
+    folder: content/posts
+    create: true
+    extension: json
+    format: json
+    identifier_field: title
+    slug: '{{slug}}'
+    filter:
+      field: type
+      value: blog
+    fields:
+      - { label: 記事ID, name: id, widget: string }
+      - { label: 種別, name: type, widget: hidden, default: blog }
+      - { label: 記事タイトル, name: title, widget: string }
+      - { label: URL用slug, name: slug, widget: string }
+      - { label: 公開状態, name: status, widget: select, options: [draft, published], default: draft }
+      - { label: 公開日, name: publishedAt, widget: date, required: false, format: 'YYYY-MM-DD' }
+      - { label: 概要, name: summary, widget: text }
+      - { label: 一覧画像, name: coverImage, widget: image, required: false }
+      - { label: 画像の説明, name: coverAlt, widget: string, required: false }
+      - label: タグ
+        name: tags
+        widget: relation
+        collection: tags
+        search_fields: [label]
+        value_field: id
+        display_fields: [label]
+        multiple: true
+        required: false
+      - label: 本文
+        name: body
+        widget: list
+        typeKey: type
+        types:
+          - label: 写真
+            name: image
+            widget: object
+            fields:
+              - { label: 写真, name: src, widget: image }
+              - { label: 代替テキスト, name: alt, widget: string }
+              - { label: 写真の説明, name: caption, widget: string, required: false }
+          - label: 見出しと文章
+            name: section
+            widget: object
+            fields:
+              - { label: 見出し, name: heading, widget: string }
+              - label: 段落
+                name: blocks
+                widget: list
+                typeKey: type
+                types:
+                  - label: 文章
+                    name: paragraph
+                    widget: object
+                    fields:
+                      - { label: 本文, name: text, widget: text }
+  - name: tags
+    label: タグ管理
+    folder: content/tags
+    create: true
+    extension: json
+    format: json
+    identifier_field: label
+    slug: '{{id}}'
+    fields:
+      - { label: タグID, name: id, widget: string }
+      - { label: 表示名, name: label, widget: string }
