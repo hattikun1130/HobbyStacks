@@ -223,9 +223,13 @@ const tagsById = new Map(tags.map((tag) => [tag.id, tag]));
 const typeDefinitions = JSON.parse(await readFile(typesPath, 'utf8'));
 const typesById = new Map(typeDefinitions.map((type) => [type.id, type]));
 const filenames = (await readdir(postsDirectory)).filter((name) => name.endsWith('.json')).sort();
-const posts = await Promise.all(filenames.map(async (filename) =>
-  JSON.parse(await readFile(path.join(postsDirectory, filename), 'utf8'))
-));
+const posts = await Promise.all(filenames.map(async (filename) => {
+  const post = JSON.parse(await readFile(path.join(postsDirectory, filename), 'utf8'));
+  // CMSでは未選択の任意タグが省略またはnullで保存される。
+  post.tags ??= [];
+  if (!Array.isArray(post.tags)) throw new Error(`タグが配列ではありません: ${filename}`);
+  return post;
+}));
 
 const publishedPosts = posts.filter((post) => post.status === 'published');
 publishedPosts.sort((left, right) => (left.listOrder ?? Number.MAX_SAFE_INTEGER) - (right.listOrder ?? Number.MAX_SAFE_INTEGER));
