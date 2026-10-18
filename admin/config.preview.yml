@@ -23,7 +23,7 @@ collections:
       - { label: 記事タイトル, name: title, widget: string }
       - { label: URL用slug, name: slug, widget: string }
       - { label: 公開状態, name: status, widget: select, options: [draft, published], default: draft }
-      - { label: 公開日, name: publishedAt, widget: date, required: false, format: 'YYYY-MM-DD' }
+      - { label: 公開日, name: publishedAt, widget: datetime, required: false, date_format: 'YYYY-MM-DD', time_format: false }
       - { label: 概要, name: summary, widget: text }
       - { label: 一覧画像, name: coverImage, widget: image, required: false }
       - { label: 画像の説明, name: coverAlt, widget: string, required: false }
@@ -42,8 +42,8 @@ collections:
         fields:
           - { label: 行き先, name: destination, widget: string }
           - { label: 旅行番号, name: tripNumber, widget: number, value_type: int, required: false }
-          - { label: 開始日, name: startDate, widget: date, required: false, format: 'YYYY-MM-DD' }
-          - { label: 終了日, name: endDate, widget: date, required: false, format: 'YYYY-MM-DD' }
+          - { label: 開始日, name: startDate, widget: datetime, required: false, date_format: 'YYYY-MM-DD', time_format: false }
+          - { label: 終了日, name: endDate, widget: datetime, required: false, date_format: 'YYYY-MM-DD', time_format: false }
       - label: 本文
         name: body
         widget: list
@@ -90,7 +90,7 @@ collections:
       - { label: 記事タイトル, name: title, widget: string }
       - { label: URL用slug, name: slug, widget: string }
       - { label: 公開状態, name: status, widget: select, options: [draft, published], default: draft }
-      - { label: 公開日, name: publishedAt, widget: date, required: false, format: 'YYYY-MM-DD' }
+      - { label: 公開日, name: publishedAt, widget: datetime, required: false, date_format: 'YYYY-MM-DD', time_format: false }
       - { label: 概要, name: summary, widget: text }
       - { label: 一覧画像, name: coverImage, widget: image, required: false }
       - { label: 画像の説明, name: coverAlt, widget: string, required: false }
