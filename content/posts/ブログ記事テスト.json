@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "type": "section",
+      "heading": "なんてことだ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "テスト投稿のBLOGです\nなにもありませんよ"
+        }
+      ]
+    }
+  ],
+  "coverImage": "/img/uploads/スクリーンショット-2026-04-29-183452.png",
+  "summary": "テスト",
+  "slug": "test-blog-xx",
+  "listOrder": 4,
+  "coverAlt": "テスト画像_ByMSFS2024",
+  "status": "draft",
+  "pageReady": true,
+  "title": "ブログ記事テスト",
+  "type": "blog",
+  "id": "test-blog-xx"
+}
