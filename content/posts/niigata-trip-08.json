@@ -1,21 +1,34 @@
 {
-  "id": "trip-08-niigata",
-  "listOrder": 3,
-  "type": "trip",
-  "title": "新潟旅行",
-  "slug": "niigata-trip-08",
-  "status": "published",
   "publishedAt": null,
-  "summary": "旅行という名の帰省です。半分旅行みたいな。",
-  "coverImage": "img/SYO-travel.jpg",
-  "coverAlt": "新潟旅行の写真",
-  "tags": ["niigata"],
+  "body": [
+    {
+      "type": "section",
+      "heading": "なんで新潟？",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "実家があります。\n帰省ですね"
+        }
+      ]
+    }
+  ],
   "typeData": {
     "destination": "新潟",
     "tripNumber": 8,
     "startDate": null,
     "endDate": null
   },
-  "body": [],
-  "pageReady": false
+  "coverImage": "img/SYO-travel.jpg",
+  "summary": "旅行という名の帰省です。半分旅行みたいな。",
+  "slug": "niigata-trip-08",
+  "listOrder": 3,
+  "coverAlt": "新潟旅行の写真",
+  "status": "published",
+  "pageReady": false,
+  "title": "新潟旅行",
+  "tags": [
+    "niigata"
+  ],
+  "type": "trip",
+  "id": "trip-08-niigata"
 }
